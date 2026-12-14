@@ -71,13 +71,12 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      // We don't have a social card. Maybe we will eventually, and this can be uncommented.
-      // image: 'img/docusaurus-social-card.jpg',
+      image: 'img/social-card.png',
       navbar: {
         title: 'fluid-queue',
         logo: {
-          alt: 'fluid-queue shark logo',
-          src: 'img/favicon.ico',
+          alt: 'fluid-queue logo',
+          src: 'img/fluid-queue-logo.svg',
         },
         items: [
           {
